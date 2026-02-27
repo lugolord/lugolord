@@ -101,7 +101,6 @@ Esto me ha permitido:
 ## 📫 Contacto
 
 📧 Email: luisgonz.dev@gmail.com  
-📱 Tel: +54 9 11 27172491  
 💼 LinkedIn: https://linkedin.com/in/luisgonzr  
 🌐 Portfolio: https://luisgonz.tech  
 
