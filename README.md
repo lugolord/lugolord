@@ -102,7 +102,7 @@ Esto me ha permitido:
 
 📧 Email: luisgonz.dev@gmail.com  
 💼 LinkedIn: https://linkedin.com/in/luisgonzr  
-🌐 Portfolio: https://luisgonz.tech  
+🌐 Portfolio: https://luisgonzdev.online  
 
 ---
 
